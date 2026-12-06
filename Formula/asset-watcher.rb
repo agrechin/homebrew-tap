@@ -5,21 +5,21 @@
 class AssetWatcher < Formula
   desc "A command-line utility to fetch a list of IP addresses across a Google Cloud organization through Google Asset API."
   homepage "https://github.com/agrechin/asset-watcher"
-  version "0.2.2"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/agrechin/asset-watcher/releases/download/v0.2.2/asset-watcher_0.2.2_darwin_x86_64.tar.gz"
-      sha256 "93095dfa923d526843d78922308de6c111b3bc3dd2bf8c6ac624f22e1199e85d"
+      url "https://github.com/agrechin/asset-watcher/releases/download/v0.3.0/asset-watcher_0.3.0_darwin_x86_64.tar.gz"
+      sha256 "3d6cba7a7e8724d1b454b62cb83c78f4c19eaf5f75194e8eed7ed5f03d4bac14"
 
       define_method(:install) do
         bin.install "asset-watcher"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/agrechin/asset-watcher/releases/download/v0.2.2/asset-watcher_0.2.2_darwin_arm64.tar.gz"
-      sha256 "acfa5a02e93b2e84ad0813c5e0c10eac9dae3da3009b65a0066df1a241215213"
+      url "https://github.com/agrechin/asset-watcher/releases/download/v0.3.0/asset-watcher_0.3.0_darwin_arm64.tar.gz"
+      sha256 "fb1a11e4bbb04285f1f6a5336f860ae94c8c7f77c7e20cff84b6d20c219451b7"
 
       define_method(:install) do
         bin.install "asset-watcher"
@@ -29,8 +29,8 @@ class AssetWatcher < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/agrechin/asset-watcher/releases/download/v0.2.2/asset-watcher_0.2.2_linux_x86_64.tar.gz"
-      sha256 "e1e430e73993c7d10c5d176a96765d6547537e573c9d563ce7879688a475709a"
+      url "https://github.com/agrechin/asset-watcher/releases/download/v0.3.0/asset-watcher_0.3.0_linux_x86_64.tar.gz"
+      sha256 "d8ed281a628321b8ea1193c4ec45c64eacef6db34b83f41fda3c3262a761c7de"
       define_method(:install) do
         bin.install "asset-watcher"
       end
