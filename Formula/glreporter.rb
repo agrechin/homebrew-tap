@@ -2,7 +2,7 @@
 # frozen_string_literal: true
 
 class Glreporter < Formula
-  desc "CLI tool for validating, comparing, and manipulating semantic versions"
+  desc "CLI tool to inventory management of GitLab groups and projects"
   homepage "https://github.com/agrechin/glreporter"
   version "0.4.0"
   license "MIT"
